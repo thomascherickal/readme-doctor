@@ -93,6 +93,7 @@ fieldset.card > legend + * { clear: both; }
 :where([data-theme='professional']) h1 { display: flex; align-items: center; gap: 0.8rem; font-size: clamp(1.7rem, 5.5vw, 2.4rem); color: var(--ink); }
 :where([data-theme='professional']) h1::after { content: ""; flex: 1; min-width: 1.5rem; height: 3px; background: linear-gradient(90deg, var(--d1), transparent); }
 :where([data-theme='professional']) .card { background: linear-gradient(90deg, transparent 2.1rem, var(--d1) 2.1rem, var(--d1) 2.2rem, transparent 2.2rem), repeating-linear-gradient(transparent 0 1.65rem, var(--surface2) 1.65rem 1.75rem), var(--surface); border: 1px solid var(--line); border-radius: 3px; padding-left: 2.9rem; box-shadow: 2px 3px 8px rgb(0 0 0 / 0.18); }
+[data-theme='professional'] .sample-cards > .card { padding-left: 2.9rem; } /* clear the chart's margin rule */
 :where([data-theme='professional']) .btn { border-radius: 4px; }
 :where([data-theme='professional']) .btn.primary { background: linear-gradient(110deg, var(--btn), var(--btn2)); border-color: transparent; }
 [data-theme='professional'] .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 0.6rem; }

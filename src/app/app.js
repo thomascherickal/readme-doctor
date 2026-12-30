@@ -2,6 +2,16 @@ import { sample } from './sample.js';
 import { checkScreen } from './check.js';
 import { buildScreen } from './build-form.js';
 import { projectsScreen } from './projects.js';
+import { RULES } from '../rules/score.js';
+
+const fixes = (p) => (p.failed.length ? `Fix these, biggest first: ${RULES.filter((r) => p.failed.includes(r.id)).map((r) => r.name).join('; ')}.` : 'Nothing left to fix.');
+/** The Sample Data tab: projects by grade, shown as My Three shows them, with the rules still failing. */
+const sampleView = {
+  sections: [
+    { collection: 'projects', title: 'Pinned projects', groupBy: (r) => r.grade,
+      item: (r) => ({ title: r.name, lines: [`${r.score} out of 100, checked ${r.date}`, `History: ${r.history.map((x) => x.score).join(', ')}`, fixes(r)] }) },
+  ],
+};
 
 const common = { id: 'str', updatedAt: 'num', sample: { opt: 'bool' } };
 
@@ -19,6 +29,7 @@ export const app = {
   },
   labels: { projects: 'pinned projects' },
   sample,
+  sampleView,
   explain: {
     what: "README Doctor scores a portfolio README against 24 rules and shows exactly what to fix first, so a recruiter who does not read code still understands the project. It reads text only: it cannot tell whether a link works, whether the code runs or whether a claim is true.",
     steps: [
