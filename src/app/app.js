@@ -19,6 +19,17 @@ export const app = {
   },
   labels: { projects: 'pinned projects' },
   sample,
+  explain: {
+    what: "README Doctor scores a portfolio README against 24 rules and shows exactly what to fix first, so a recruiter who does not read code still understands the project. It reads text only: it cannot tell whether a link works, whether the code runs or whether a claim is true.",
+    steps: [
+      "Open Check and paste your README, or open a .md file.",
+      "Read the score and the first three fixes. Tap a fix to jump to the line.",
+      "Edit the text and watch the score move.",
+      "Give the project a name and save its score to My Three.",
+      "Use Template to start a new README from a clear outline, and copy the fix list as GitHub check boxes.",
+    ],
+    preview: "projects",
+  },
   ai: {
     queries: [
       "What are the three most important fixes for my README right now?",

@@ -9,7 +9,7 @@ async function tabTo(page, locator) {
 }
 
 test('paste, follow a fix, raise the score and pin it by keyboard', async ({ page }) => {
-  await page.goto('./');
+  await page.goto('./#/');
   const box = page.getByLabel('Your README, in Markdown');
   await tabTo(page, box);
   await page.keyboard.type('# Tool\n\nA small tool that sorts the receipts I scan each month.');
