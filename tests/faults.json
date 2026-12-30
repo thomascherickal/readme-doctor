@@ -1,0 +1,17 @@
+[
+  ["src/rules/score.js", "SECRET_CAP = 40", "SECRET_CAP = 41"],
+  ["src/rules/score.js", "points >= 85 && coreFull", "points >= 85"],
+  ["src/rules/score.js", "points >= 70", "points > 92"],
+  ["src/rules/core-rules.js", "count <= 40", "count < 40000"],
+  ["src/rules/core-rules.js", "s.words >= 15", "s.words >= 0"],
+  ["src/rules/core-rules.js", ".replace(/\\b(19|20)\\d\\d\\b/g, ' ')", ""],
+  ["src/rules/core-rules.js", "[0.5, worded.h.line, note]", "[1, worded.h.line, note]"],
+  ["src/rules/standard-rules.js", "total >= 150 && total <= 1500", "total >= 0"],
+  ["src/rules/standard-rules.js", "!i.badge", "true"],
+  ["src/rules/standard-rules.js", "c.fenced && !c.lang", "false"],
+  ["src/rules/polish-rules.js", "total <= 600 || ", "true || "],
+  ["src/rules/polish-rules.js", "p.words > 120", "p.words > 12000"],
+  ["src/rules/polish-rules.js", "badges.length <= 6", "badges.length <= 7"],
+  ["src/rules/parse.js", "return '';\n    }\n    if (fence) {", "return line;\n    }\n    if (fence) {"],
+  ["src/rules/secrets.js", "found[0].slice(0, 4)", "found[0]"]
+]
