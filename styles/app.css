@@ -3,7 +3,7 @@
 textarea { width: 100%; resize: vertical; }
 input[type='file'] { max-width: 100%; }
 .readme { font-family: ui-monospace, monospace; line-height: 24px; white-space: pre; }
-.hero { text-align: center; border-top: 8px solid var(--accent); }
+.hero { text-align: center; }
 .hero.good { border-top-color: var(--good); }
 .hero.warn { border-top-color: var(--warn); }
 .hero.bad { border-top-color: var(--bad); }
