@@ -10,7 +10,8 @@ export function projectsScreen(ctx) {
       'Check a README, give the project a name and save its score.', 'Check a README', () => ctx.go(''))];
   }
   const shared = RULES.filter((r) => projects.filter((p) => p.failed.includes(r.id)).length > 1);
-  const ready = projects.length === MAX_PROJECTS && projects.every((p) => p.grade === 'Pass');
+  const own = projects.filter((p) => !p.sample); // sample projects never count towards the three
+  const ready = own.length === MAX_PROJECTS && own.every((p) => p.grade === 'Pass');
   const drop = async (project) => {
     await ctx.store.update((d) => { d.projects = d.projects.filter((p) => p.id !== project.id); });
     ctx.toast('Project removed.', async () => {

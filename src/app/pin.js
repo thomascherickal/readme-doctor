@@ -11,7 +11,7 @@ export function pinForm(ctx, result, field) {
     const title = name.value.trim();
     if (!title) return ctx.toast('Give the project a name.');
     const found = ctx.store.data.projects.find((p) => p.name === title);
-    if (!found && ctx.store.data.projects.length >= MAX_PROJECTS) return ctx.toast('Three projects are pinned already. Remove one first.');
+    if (!found && ctx.store.data.projects.filter((p) => !p.sample).length >= MAX_PROJECTS) return ctx.toast('Three projects are pinned already. Remove one first.');
     ctx.draft.name = title;
     const date = dateStamp(ctx.now());
     await ctx.store.update((d) => {

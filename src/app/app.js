@@ -19,6 +19,20 @@ export const app = {
   },
   labels: { projects: 'pinned projects' },
   sample,
+  ai: {
+    queries: [
+      "What are the three most important fixes for my README right now?",
+      "Write a one-paragraph summary a recruiter can read in ten seconds.",
+      "Suggest a clear Install and Usage section for my project.",
+      "How should I show results or numbers in a portfolio README?",
+      "Rewrite my project title and tagline so the value is obvious.",
+      "What screenshots or demos would make this README stronger?",
+      "Explain why a README matters to recruiters who don't read code.",
+      "Write a short Tech stack section without a wall of logos.",
+      "How do I describe my own part in a team project honestly?",
+      "What should I put in a Lessons learned section?",
+    ],
+  },
   routes: [
     { path: '', label: 'Check', render: checkScreen },
     { path: 'build', label: 'Template', render: buildScreen },

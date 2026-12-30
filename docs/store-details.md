@@ -22,7 +22,7 @@ It reads text only. It cannot tell whether a link works, whether the code runs o
 
 ## Privacy and offline use
 
-Everything stays in your browser. Your README text is never saved, only the scores you choose to pin. There is no account, no tracking and no AI. After the first visit it works with no connection.
+Everything stays in your browser. Your README text is never saved, only the scores you choose to pin. There is no account and no tracking. An optional AI assistant works only with your own OpenRouter key, and only what you ask it leaves the device. After the first visit it works with no connection.
 
 ## Install it
 
